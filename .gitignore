@@ -1,0 +1,135 @@
+# RNA-Seq Analysis Project .gitignore
+# Excludes bioinformatics data files, temporary files, and output directories
+
+# ===== DATA FILES =====
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.gtf
+*.gff
+*.gff3
+*.bed
+*.vcf
+*.vcf.gz
+*.tbi
+
+# TCGA/GDC data
+GDCdata/
+GDCdata_*/
+*.tsv
+*.csv
+!example_*.tsv
+!example_*.csv
+
+# Expression data
+*.txt
+*.counts
+*.fpkm
+*.tpm
+
+# ===== R SPECIFIC =====
+# R workspace files
+*.RData
+*.Rhistory
+*.Rapp.history
+*.Rprofile
+*.Ruserdata
+*.rimage
+*.rds
+
+# R package directories
+R_gdc/
+R_libs/
+R_packages/
+
+# ===== OUTPUT FILES =====
+# Plots and figures
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.svg
+*.tiff
+*.eps
+
+# Analysis results
+results/
+output/
+plots/
+figures/
+
+# ===== TEMPORARY FILES =====
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.Rproj
+
+# Log files
+*.log
+*.out
+*.err
+
+# ===== LARGE FILES =====
+# Files larger than 100MB
+*.h5
+*.hdf5
+*.rda
+*.rdata
+
+# ===== SAMPLE DATA =====
+# Sample grouping files (keep examples)
+sample_files/
+!example_*.tsv
+
+# ===== COMPUTATIONAL RESOURCES =====
+# Memory dumps
+*.dump
+*.core
+
+# ===== BACKUP FILES =====
+*.bak
+*.backup
+*.old
+*.orig
+
+# ===== NETWORK/REMOTE =====
+# Remote data connections
+*.url
+*.link
+
+# ===== SECURITY =====
+# API keys and credentials
+*.key
+*.pem
+*.p12
+config.ini
+secrets.txt
+
+# ===== VERSION CONTROL =====
+# Git specific
+.git/
+.gitignore~
+
+# ===== DOCUMENTATION =====
+# Generated documentation
+docs/_build/
+docs/build/
+
+# ===== TESTING =====
+# Test outputs
+test_outputs/
+coverage/
+.coverage
